@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/garden-banner[1].svg" alt="A little digital garden: ideas, code and curious builds" width="100%" />
+    <img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/garden-banner%5B1%5D.svg" alt="A little digital garden: ideas, code and curious builds" width="100%" />
   <h1>Hey, I’m Sri Pranathi 🌿</h1>
   <p><b>Computer Science student building GenAI, data, and web projects</b></p>
   <p><i>Part project greenhouse, part notebook from the things I’m learning.</i></p>
@@ -82,10 +82,9 @@ A living toolkit gathered across my AI, data, web, and drone projects. Brand mar
 A document workspace for PDF analysis, page-level comparison, and retrieval-based Q&A across uploaded files. Built with FastAPI, LangChain, Gemini embeddings, and FAISS.
 
 <p align="center">
-  <a href="https://github.com/sonua11y/DOCUMENT_PORTAL"><img src="assets/portal-analysis[1].png" alt="Document Portal analysis screen" width="32%" /></a>
-  <a href="https://github.com/sonua11y/DOCUMENT_PORTAL"><img src="assets/portal-compare[1].png" alt="Document Portal comparison screen" width="32%" /></a>
-  <a href="https://github.com/sonua11y/DOCUMENT_PORTAL"><img src="assets/portal-chat[1].png" alt="Document Portal document chat screen" width="32%" /></a>
-</p>
+    <a href="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/portal-analysis%5B1%5D.png"><img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/portal-analysis%5B1%5D.png" alt="Document Portal analysis screen" width="32%" /></a>
+  <a href="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/portal-compare%5B1%5D.png"><img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/portal-compare%5B1%5D.png" alt="Document Portal comparison screen" width="32%" /></a>
+  <a href="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/portal-chat%5B1%5D.png"><img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/portal-chat%5B1%5D.png" alt="Document Portal document chat screen" width="32%" /></a></p>
 
 **[Explore the repository →](https://github.com/sonua11y/DOCUMENT_PORTAL)**
 
@@ -94,9 +93,8 @@ A document workspace for PDF analysis, page-level comparison, and retrieval-base
 A simulation-based drone-vision project that runs YOLOv8 detections on FPV footage and maps obstacles to simple navigation commands.
 
 <p align="center">
-  <a href="https://github.com/sonua11y/Aeromind"><img src="assets/skytitan-detection[1].png" alt="SkyTitan drone detection preview" width="48%" /></a>
-  <a href="https://github.com/sonua11y/Aeromind"><img src="assets/skytitan-upload[1].png" alt="SkyTitan video upload screen" width="48%" /></a>
-</p>
+    <a href="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/skytitan-detection%5B1%5D.png"><img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/skytitan-detection%5B1%5D.png" alt="SkyTitan drone detection preview" width="48%" /></a>
+  <a href="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/skytitan-upload%5B1%5D.png"><img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/skytitan-upload%5B1%5D.png" alt="SkyTitan video upload screen" width="48%" /></a></p>
 
 **[Explore the repository →](https://github.com/sonua11y/Aeromind)**
 
@@ -104,7 +102,7 @@ A simulation-based drone-vision project that runs YOLOv8 detections on FPV foota
 
 A profile assistant for natural-language student queries, backed by a LangChain SQL agent, FastAPI, and SQLite.
 
-<p align="center"><a href="https://github.com/sonua11y/Profile-Updating-Chatbot-Kalvi"><img src="assets/kalvi-dashboard-anonymized[1].png" alt="Kalvi profile dashboard with chatbot; sample identity anonymized" width="88%" /></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/kalvi-dashboard-anonymized%5B1%5D.png"><img src="https://raw.githubusercontent.com/sonua11y/sonua11y/main/assets/kalvi-dashboard-anonymized%5B1%5D.png" alt="Kalvi profile dashboard with chatbot; sample identity anonymized" width="88%" /></a></p>
 
 **[Explore the repository →](https://github.com/sonua11y/Profile-Updating-Chatbot-Kalvi)**
 
