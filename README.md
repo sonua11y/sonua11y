@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/garden-banner[1.]svg" alt="A little digital garden: ideas, code and curious builds" width="100%" />
+  <img src="assets/garden-banner[1].svg" alt="A little digital garden: ideas, code and curious builds" width="100%" />
   <h1>Hey, I’m Sri Pranathi 🌿</h1>
   <p><b>Computer Science student building GenAI, data, and web projects</b></p>
   <p><i>Part project greenhouse, part notebook from the things I’m learning.</i></p>
