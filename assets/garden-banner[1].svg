@@ -1,33 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
 <title id="title">Sri Pranathi's code garden</title>
 <desc id="desc">A colorful digital garden with code, documents, and a little drone.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182746"/><stop offset="0.5" stop-color="#5b4b8a"/><stop offset="1" stop-color="#ef829e"/></linearGradient>
-<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/><stop offset="1" stop-color="#e9f9ff" stop-opacity="0.94"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="28" fill="url(#bg)"/>
-<circle cx="1080" cy="42" r="88" fill="#ffd86a" opacity="0.22"/>
-<circle cx="963" cy="270" r="125" fill="#68e0b3" opacity="0.18"/>
-<path d="M0 270 Q150 220 310 276 T620 270 T920 274 T1200 252 V320 H0Z" fill="#56c99a" opacity="0.30"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182746"/><stop offset="0.5" stop-color="#5b4b8a"/><stop offset="1" stop-color="#ef829e"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/><stop offset="1" stop-color="#e9f9ff" stop-opacity="0.94"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/><circle cx="1080" cy="42" r="88" fill="#ffd86a" opacity="0.22"/><circle cx="963" cy="270" r="125" fill="#68e0b3" opacity="0.18"/><path d="M0 270 Q150 220 310 276 T620 270 T920 274 T1200 252 V320 H0Z" fill="#56c99a" opacity="0.30"/>
 <text x="72" y="90" fill="#d4fff0" font-family="Verdana,Arial,sans-serif" font-size="23" font-weight="600">A LITTLE DIGITAL GARDEN</text>
-<text x="68" y="158" fill="#ffffff" font-family="Verdana,Arial,sans-serif" font-size="36" font-weight="700">Ideas, code &amp; curious builds</text>
+<text x="68" y="158" fill="#ffffff" font-family="Verdana,Arial,sans-serif" font-size="27" font-weight="700">Ideas, code &amp; curious builds</text>
 <text x="72" y="205" fill="#f2edff" font-family="Verdana,Arial,sans-serif" font-size="22">AI  ·  data  ·  useful things with buttons</text>
-<g transform="translate(720 75)">
-<rect x="0" y="22" width="122" height="154" rx="18" fill="url(#card)" transform="rotate(-7 61 99)"/>
-<rect x="28" y="4" width="122" height="154" rx="18" fill="url(#card)" transform="rotate(6 89 81)"/>
-<path d="M58 52 h52 v67 h-52z" fill="#b8d8ff" transform="rotate(6 84 85)"/>
-<path d="M69 70 h34 M69 82 h34 M69 94 h25" stroke="#4365b6" stroke-width="5" stroke-linecap="round" transform="rotate(6 84 85)"/>
-<circle cx="154" cy="150" r="27" fill="#ffca68"/>
-<path d="M145 150 h18 M154 141 v18" stroke="#734f2a" stroke-width="5" stroke-linecap="round"/>
-</g>
-<g transform="translate(930 78)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M36 43 h114 a17 17 0 0 1 17 17 v91 a17 17 0 0 1-17 17 H36 a17 17 0 0 1-17-17 V60 a17 17 0 0 1 17-17z" fill="#ffffff" fill-opacity="0.17"/>
-<path d="M49 81 h82 M49 102 h68 M49 123 h50"/>
-</g>
-<g fill="#ffe7a8">
-<circle cx="670" cy="57" r="5"/><circle cx="688" cy="72" r="3"/><circle cx="1111" cy="246" r="5"/><circle cx="1140" cy="222" r="3"/>
-</g>
-<g transform="translate(1090 232)" stroke="#dbffe6" stroke-width="4" stroke-linecap="round" fill="none">
-<path d="M0 48 Q12 8 24 0 M12 28 Q-10 12 -15 17 M17 17 Q34 7 38 10"/>
-</g>
+<g transform="translate(720 75)"><rect x="0" y="22" width="122" height="154" rx="18" fill="url(#card)" transform="rotate(-7 61 99)"/><rect x="28" y="4" width="122" height="154" rx="18" fill="url(#card)" transform="rotate(6 89 81)"/><path d="M58 52 h52 v67 h-52z" fill="#b8d8ff" transform="rotate(6 84 85)"/><path d="M69 70 h34 M69 82 h34 M69 94 h25" stroke="#4365b6" stroke-width="5" stroke-linecap="round" transform="rotate(6 84 85)"/><circle cx="154" cy="150" r="27" fill="#ffca68"/><path d="M145 150 h18 M154 141 v18" stroke="#734f2a" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(930 78)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M36 43 h114 a17 17 0 0 1 17 17 v91 a17 17 0 0 1-17 17 H36 a17 17 0 0 1-17-17 V60 a17 17 0 0 1 17-17z" fill="#ffffff" fill-opacity="0.17"/><path d="M49 81 h82 M49 102 h68 M49 123 h50"/></g>
+<g fill="#ffe7a8"><circle cx="670" cy="57" r="5"/><circle cx="688" cy="72" r="3"/><circle cx="1111" cy="246" r="5"/><circle cx="1140" cy="222" r="3"/></g><g transform="translate(1090 232)" stroke="#dbffe6" stroke-width="4" stroke-linecap="round" fill="none"><path d="M0 48 Q12 8 24 0 M12 28 Q-10 12 -15 17 M17 17 Q34 7 38 10"/></g>
 </svg>
