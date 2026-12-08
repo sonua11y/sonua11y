@@ -52,6 +52,9 @@ A simulation-based drone-vision project that runs YOLOv8 detections on FPV foota
 
 ## 🌻 Open source, beyond my own repos
 
+- **[Sentinel AI · merged PR #18](https://github.com/Uday9909/Sentinel-Ai/pull/18)** — added Kafka reconnection with exponential backoff and graceful shutdown handling.
+- **[Zulip · PR #39927](https://github.com/zulip/zulip/pull/39927)** — migrated a compose banner to the modern banner component; currently open for review.
+
 <div align="center">
   <br />
   <i>Thanks for wandering through 🌱</i>
